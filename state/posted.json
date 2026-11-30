@@ -1,11 +1,5 @@
 [
  {
-  "id": "pf010_tangerina",
-  "media_id": "18115784711117343",
-  "permalink": "https://www.instagram.com/reel/DfIL-0YnM9v/",
-  "quando": "2026-10-30T18:07:13+00:00"
- },
- {
   "id": "pf011_morango",
   "media_id": "18121626643955078",
   "permalink": "https://www.instagram.com/reel/DfIeOsDDfdJ/",
@@ -581,5 +575,12 @@
   "media_id": "18057894755812395",
   "permalink": "https://www.instagram.com/reel/DgVr1TQhCDV/",
   "quando": "2026-11-29T20:26:58+00:00"
+ },
+ {
+  "id": "pf010_tangerina",
+  "formato": "checklist",
+  "media_id": "18202098565388097",
+  "permalink": "https://www.instagram.com/reel/DgWbkiyPs_G/",
+  "quando": "2026-11-30T03:23:57+00:00"
  }
 ]
