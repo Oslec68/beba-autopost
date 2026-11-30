@@ -1,9 +1,8 @@
 name: Publicar Carrossel/Post @beba.wellness
 
 on:
-  schedule:
-    # Horário de Brasília = UTC-3  ->  16:10 (entre os Reels das 13:10 e 19:10)
-    - cron: "10 19 * * *"
+  # Horários disparados pelo Make (cenários "Autopost beba"), que chamam este workflow com origem=agenda.
+  # A agenda do GitHub atrasava de 4 a 9 horas e foi desligada em favor do Make.
   workflow_dispatch:
     inputs:
       post_id:
