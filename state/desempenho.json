@@ -1,52 +1,52 @@
 {
- "atualizado": "2026-11-24T01:11:01+00:00",
+ "atualizado": "2026-12-01T04:10:52+00:00",
  "metricas_completas": true,
- "nota_media": 16.5,
+ "nota_media": 16.7,
  "pesos": {
-  "rotina": 0.67,
-  "vs": 1.19,
-  "quiz": 1.4,
-  "lineup": 0.69,
-  "checklist": 1.09
+  "rotina": 0.7,
+  "vs": 1.07,
+  "quiz": 1.32,
+  "lineup": 0.75,
+  "checklist": 0.97
  },
  "por_formato": {
   "rotina": {
-   "n": 23,
-   "media": 11.1
+   "n": 16,
+   "media": 11.6
   },
   "vs": {
-   "n": 15,
-   "media": 19.7
+   "n": 20,
+   "media": 17.9
   },
   "quiz": {
-   "n": 17,
-   "media": 23.2
+   "n": 21,
+   "media": 22.1
   },
   "lineup": {
-   "n": 10,
-   "media": 11.4
+   "n": 12,
+   "media": 12.5
   },
   "checklist": {
-   "n": 9,
-   "media": 18.1
+   "n": 14,
+   "media": 16.2
   }
  },
  "por_sabor": {
-  "limao": {
-   "n": 21,
-   "media": 14.0
+  "pessego": {
+   "n": 20,
+   "media": 19.8
   },
-  "tangerina": {
-   "n": 17,
-   "media": 14.8
+  "limao": {
+   "n": 22,
+   "media": 13.6
   },
   "morango": {
-   "n": 18,
-   "media": 17.7
+   "n": 20,
+   "media": 17.8
   },
-  "pessego": {
-   "n": 18,
-   "media": 19.9
+  "tangerina": {
+   "n": 21,
+   "media": 16.0
   }
  },
  "posts": [
@@ -56,10 +56,10 @@
    "formato": "vs",
    "permalink": "https://www.instagram.com/reel/Df-eBN6lPkY/",
    "quando": "2026-11-20T20:03:47+00:00",
-   "nota": 56,
-   "views": 43,
-   "reach": 26,
-   "likes": 4,
+   "nota": 60,
+   "views": 45,
+   "reach": 27,
+   "likes": 5,
    "comments": 0,
    "shares": 1,
    "saved": 0
@@ -74,6 +74,20 @@
    "views": 43,
    "reach": 40,
    "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf076_tangerina",
+   "sabor": "tangerina",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/DgA8bl-IKfL/",
+   "quando": "2026-11-21T19:07:58+00:00",
+   "nota": 47,
+   "views": 37,
+   "reach": 31,
+   "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -102,20 +116,6 @@
    "views": 42,
    "reach": 40,
    "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
-   "id": "pf076_tangerina",
-   "sabor": "tangerina",
-   "formato": "checklist",
-   "permalink": "https://www.instagram.com/reel/DgA8bl-IKfL/",
-   "quando": "2026-11-21T19:07:58+00:00",
-   "nota": 43,
-   "views": 33,
-   "reach": 30,
-   "likes": 5,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -154,10 +154,24 @@
    "formato": "rotina",
    "permalink": "https://www.instagram.com/reel/Df_PEV_Al-8/",
    "quando": "2026-11-21T03:12:21+00:00",
-   "nota": 35,
-   "views": 22,
-   "reach": 20,
-   "likes": 4,
+   "nota": 39,
+   "views": 24,
+   "reach": 21,
+   "likes": 5,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0
+  },
+  {
+   "id": "pf070_pessego",
+   "sabor": "pessego",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/Df5ob-hEkKl/",
+   "quando": "2026-11-18T22:58:53+00:00",
+   "nota": 36,
+   "views": 17,
+   "reach": 10,
+   "likes": 7,
    "comments": 0,
    "shares": 1,
    "saved": 0
@@ -177,20 +191,6 @@
    "saved": 0
   },
   {
-   "id": "pf070_pessego",
-   "sabor": "pessego",
-   "formato": "checklist",
-   "permalink": "https://www.instagram.com/reel/Df5ob-hEkKl/",
-   "quando": "2026-11-18T22:58:53+00:00",
-   "nota": 33,
-   "views": 16,
-   "reach": 9,
-   "likes": 6,
-   "comments": 0,
-   "shares": 1,
-   "saved": 0
-  },
-  {
    "id": "pf057_morango",
    "sabor": "morango",
    "formato": "vs",
@@ -200,6 +200,34 @@
    "views": 27,
    "reach": 22,
    "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf077_morango",
+   "sabor": "morango",
+   "formato": "quiz",
+   "permalink": "https://www.instagram.com/reel/DgBtHbilEvn/",
+   "quando": "2026-11-22T02:13:26+00:00",
+   "nota": 28,
+   "views": 20,
+   "reach": 17,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf046_pessego",
+   "sabor": "pessego",
+   "formato": "vs",
+   "permalink": "https://www.instagram.com/reel/DgLzQUCtWV6/",
+   "quando": "2026-11-26T00:19:25+00:00",
+   "nota": 26,
+   "views": 18,
+   "reach": 11,
+   "likes": 4,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -228,20 +256,6 @@
    "views": 21,
    "reach": 18,
    "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
-   "id": "pf077_morango",
-   "sabor": "morango",
-   "formato": "quiz",
-   "permalink": "https://www.instagram.com/reel/DgBtHbilEvn/",
-   "quando": "2026-11-22T02:13:26+00:00",
-   "nota": 25,
-   "views": 17,
-   "reach": 17,
-   "likes": 4,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -289,20 +303,6 @@
    "saved": 0
   },
   {
-   "id": "pf001_limao",
-   "sabor": "limao",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfAmHCLDNwq/",
-   "quando": "2026-10-27T19:21:24+00:00",
-   "nota": 21,
-   "views": 17,
-   "reach": 6,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
    "id": "pf021_limao",
    "sabor": "limao",
    "formato": "lineup",
@@ -326,6 +326,34 @@
    "views": 17,
    "reach": 17,
    "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf026_tangerina",
+   "sabor": "tangerina",
+   "formato": "quiz",
+   "permalink": "https://www.instagram.com/reel/DgJQsqaTEtC/",
+   "quando": "2026-11-25T00:39:02+00:00",
+   "nota": 21,
+   "views": 9,
+   "reach": 8,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf044_tangerina",
+   "sabor": "tangerina",
+   "formato": "lineup",
+   "permalink": "https://www.instagram.com/reel/DgLg6R_B5jX/",
+   "quando": "2026-11-25T21:39:09+00:00",
+   "nota": 21,
+   "views": 9,
+   "reach": 6,
+   "likes": 6,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -387,6 +415,20 @@
    "saved": 0
   },
   {
+   "id": "pf007_morango",
+   "sabor": "morango",
+   "formato": "quiz",
+   "permalink": "https://www.instagram.com/reel/DgT0P6_BcgZ/",
+   "quando": "2026-11-29T03:01:55+00:00",
+   "nota": 18,
+   "views": 16,
+   "reach": 12,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
    "id": "pf013_limao",
    "sabor": "limao",
    "formato": "rotina",
@@ -429,18 +471,32 @@
    "saved": 0
   },
   {
-   "id": "pf004_pessego",
+   "id": "pf074_pessego",
    "sabor": "pessego",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfDWaLsgjcw/",
-   "quando": "2026-10-28T21:02:02+00:00",
-   "nota": 15,
-   "views": 15,
-   "reach": 10,
-   "likes": 0,
+   "formato": "quiz",
+   "permalink": "https://www.instagram.com/reel/Df-v82yD3q8/",
+   "quando": "2026-11-20T22:40:30+00:00",
+   "nota": 16,
+   "views": 12,
+   "reach": 12,
+   "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0
+  },
+  {
+   "id": "pf056_tangerina",
+   "sabor": "tangerina",
+   "formato": "lineup",
+   "permalink": "https://www.instagram.com/reel/DfqkyU_mVDK/",
+   "quando": "2026-11-13T02:38:04+00:00",
+   "nota": 15,
+   "views": 8,
+   "reach": 7,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1
   },
   {
    "id": "pf069_morango",
@@ -452,6 +508,20 @@
    "views": 11,
    "reach": 3,
    "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf081_morango",
+   "sabor": "morango",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/DgG7bBTiEzg/",
+   "quando": "2026-11-24T02:54:35+00:00",
+   "nota": 15,
+   "views": 9,
+   "reach": 7,
+   "likes": 3,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -513,29 +583,15 @@
    "saved": 0
   },
   {
-   "id": "pf074_pessego",
-   "sabor": "pessego",
-   "formato": "quiz",
-   "permalink": "https://www.instagram.com/reel/Df-v82yD3q8/",
-   "quando": "2026-11-20T22:40:30+00:00",
+   "id": "pf079_limao",
+   "sabor": "limao",
+   "formato": "lineup",
+   "permalink": "https://www.instagram.com/reel/DgEVNozFYmK/",
+   "quando": "2026-11-23T02:42:13+00:00",
    "nota": 13,
-   "views": 11,
-   "reach": 12,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
-   "id": "pf010_tangerina",
-   "sabor": "tangerina",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfIL-0YnM9v/",
-   "quando": "2026-10-30T18:07:13+00:00",
-   "nota": 12,
-   "views": 6,
-   "reach": 2,
-   "likes": 3,
+   "views": 9,
+   "reach": 5,
+   "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -583,28 +639,42 @@
    "saved": 0
   },
   {
-   "id": "pf079_limao",
-   "sabor": "limao",
-   "formato": "lineup",
-   "permalink": "https://www.instagram.com/reel/DgEVNozFYmK/",
-   "quando": "2026-11-23T02:42:13+00:00",
+   "id": "pf080_tangerina",
+   "sabor": "tangerina",
+   "formato": "quiz",
+   "permalink": "https://www.instagram.com/reel/DgGmblXArs3/",
+   "quando": "2026-11-23T23:50:59+00:00",
+   "nota": 12,
+   "views": 6,
+   "reach": 3,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf035_morango",
+   "sabor": "morango",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/DgJt8WXhGmi/",
+   "quando": "2026-11-25T04:54:33+00:00",
    "nota": 12,
    "views": 8,
-   "reach": 4,
+   "reach": 6,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saved": 0
   },
   {
-   "id": "pf002_tangerina",
+   "id": "pf006_tangerina",
    "sabor": "tangerina",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfBPFUfCWES/",
-   "quando": "2026-10-28T01:19:31+00:00",
-   "nota": 11,
-   "views": 9,
-   "reach": 4,
+   "formato": "vs",
+   "permalink": "https://www.instagram.com/reel/DgTDtB7yWKc/",
+   "quando": "2026-11-28T19:57:50+00:00",
+   "nota": 12,
+   "views": 10,
+   "reach": 7,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -667,6 +737,62 @@
    "saved": 0
   },
   {
+   "id": "pf078_pessego",
+   "sabor": "pessego",
+   "formato": "vs",
+   "permalink": "https://www.instagram.com/reel/DgDj2czkx9k/",
+   "quando": "2026-11-22T19:30:57+00:00",
+   "nota": 11,
+   "views": 9,
+   "reach": 9,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf083_limao",
+   "sabor": "limao",
+   "formato": "rotina",
+   "permalink": "https://www.instagram.com/reel/DgJA9Z9D5eq/",
+   "quando": "2026-11-24T22:21:30+00:00",
+   "nota": 11,
+   "views": 5,
+   "reach": 4,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf002_tangerina",
+   "sabor": "tangerina",
+   "formato": "vs",
+   "permalink": "https://www.instagram.com/reel/DgOy5NcTzDs/",
+   "quando": "2026-11-27T04:14:01+00:00",
+   "nota": 11,
+   "views": 7,
+   "reach": 6,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf010_tangerina",
+   "sabor": "tangerina",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/DgWbkiyPs_G/",
+   "quando": "2026-11-30T03:23:57+00:00",
+   "nota": 11,
+   "views": 9,
+   "reach": 7,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
    "id": "pf018_tangerina",
    "sabor": "tangerina",
    "formato": "checklist",
@@ -695,20 +821,6 @@
    "saved": 0
   },
   {
-   "id": "pf056_tangerina",
-   "sabor": "tangerina",
-   "formato": "lineup",
-   "permalink": "https://www.instagram.com/reel/DfqkyU_mVDK/",
-   "quando": "2026-11-13T02:38:04+00:00",
-   "nota": 10,
-   "views": 8,
-   "reach": 7,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
    "id": "pf043_limao",
    "sabor": "limao",
    "formato": "rotina",
@@ -723,14 +835,28 @@
    "saved": 0
   },
   {
-   "id": "pf078_pessego",
-   "sabor": "pessego",
-   "formato": "vs",
-   "permalink": "https://www.instagram.com/reel/DgDj2czkx9k/",
-   "quando": "2026-11-22T19:30:57+00:00",
+   "id": "pf072_tangerina",
+   "sabor": "tangerina",
+   "formato": "quiz",
+   "permalink": "https://www.instagram.com/reel/DgMOCWNBf5Z/",
+   "quando": "2026-11-26T04:13:31+00:00",
+   "nota": 10,
+   "views": 6,
+   "reach": 5,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf005_limao",
+   "sabor": "limao",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/DgRVaPChcyb/",
+   "quando": "2026-11-28T03:54:06+00:00",
    "nota": 10,
    "views": 8,
-   "reach": 9,
+   "reach": 5,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -793,14 +919,42 @@
    "saved": 0
   },
   {
-   "id": "pf005_limao",
-   "sabor": "limao",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfD3IvNCEE5/",
-   "quando": "2026-10-29T01:48:01+00:00",
-   "nota": 8,
-   "views": 6,
-   "reach": 2,
+   "id": "pf082_pessego",
+   "sabor": "pessego",
+   "formato": "vs",
+   "permalink": "https://www.instagram.com/reel/DgHSMOvk8EU/",
+   "quando": "2026-11-24T06:13:34+00:00",
+   "nota": 9,
+   "views": 5,
+   "reach": 3,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf084_tangerina",
+   "sabor": "tangerina",
+   "formato": "checklist",
+   "permalink": "https://www.instagram.com/reel/DgOEgqXBlLO/",
+   "quando": "2026-11-26T21:28:34+00:00",
+   "nota": 9,
+   "views": 5,
+   "reach": 4,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf004_pessego",
+   "sabor": "pessego",
+   "formato": "lineup",
+   "permalink": "https://www.instagram.com/reel/DgQ67YUhN17/",
+   "quando": "2026-11-28T00:02:33+00:00",
+   "nota": 9,
+   "views": 7,
+   "reach": 5,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -810,11 +964,11 @@
    "id": "pf009_limao",
    "sabor": "limao",
    "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfGc8Ehkg3T/",
-   "quando": "2026-10-30T01:56:49+00:00",
-   "nota": 8,
-   "views": 6,
-   "reach": 2,
+   "permalink": "https://www.instagram.com/reel/DgVr1TQhCDV/",
+   "quando": "2026-11-29T20:26:58+00:00",
+   "nota": 9,
+   "views": 7,
+   "reach": 6,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -900,48 +1054,6 @@
    "views": 4,
    "reach": 3,
    "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
-   "id": "pf003_morango",
-   "sabor": "morango",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfDEDbFEalO/",
-   "quando": "2026-10-28T18:21:43+00:00",
-   "nota": 7,
-   "views": 5,
-   "reach": 2,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
-   "id": "pf007_morango",
-   "sabor": "morango",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfF7mc2jv2s/",
-   "quando": "2026-10-29T21:05:30+00:00",
-   "nota": 7,
-   "views": 5,
-   "reach": 3,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0
-  },
-  {
-   "id": "pf011_morango",
-   "sabor": "morango",
-   "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfIeOsDDfdJ/",
-   "quando": "2026-10-30T20:46:32+00:00",
-   "nota": 7,
-   "views": 5,
-   "reach": 3,
-   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0
@@ -1059,29 +1171,43 @@
    "saved": 0
   },
   {
-   "id": "pf006_tangerina",
-   "sabor": "tangerina",
+   "id": "pf001_limao",
+   "sabor": "limao",
    "formato": "rotina",
-   "permalink": "https://www.instagram.com/reel/DfFpfV0D5gO/",
-   "quando": "2026-10-29T18:27:13+00:00",
-   "nota": 5,
-   "views": 5,
-   "reach": 4,
-   "likes": 0,
+   "permalink": "https://www.instagram.com/reel/DgOZ1HXB-4N/",
+   "quando": "2026-11-27T00:34:59+00:00",
+   "nota": 6,
+   "views": 4,
+   "reach": 3,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0
   },
   {
-   "id": "pf080_tangerina",
-   "sabor": "tangerina",
+   "id": "pf003_morango",
+   "sabor": "morango",
    "formato": "quiz",
-   "permalink": "https://www.instagram.com/reel/DgGmblXArs3/",
-   "quando": "2026-11-23T23:50:59+00:00",
-   "nota": 3,
-   "views": 1,
-   "reach": 0,
+   "permalink": "https://www.instagram.com/reel/DgQm_ChBj1X/",
+   "quando": "2026-11-27T21:08:22+00:00",
+   "nota": 5,
+   "views": 3,
+   "reach": 2,
    "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0
+  },
+  {
+   "id": "pf011_morango",
+   "sabor": "morango",
+   "formato": "vs",
+   "permalink": "https://www.instagram.com/reel/DgY11HLtWgL/",
+   "quando": "2026-12-01T01:51:59+00:00",
+   "nota": 0,
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0
