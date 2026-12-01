@@ -1,11 +1,5 @@
 [
  {
-  "id": "pf013_limao",
-  "media_id": "17929684842185095",
-  "permalink": "https://www.instagram.com/reel/DfKq_RIAqKj/",
-  "quando": "2026-10-31T17:16:30+00:00"
- },
- {
   "id": "pf015_morango",
   "media_id": "18101111867376305",
   "permalink": "https://www.instagram.com/reel/DfK9bA6E0UL/",
@@ -584,5 +578,12 @@
   "media_id": "18145334512618193",
   "permalink": "https://www.instagram.com/reel/DgZXsTUBqjj/",
   "quando": "2026-12-01T06:48:00+00:00"
+ },
+ {
+  "id": "pf013_limao",
+  "formato": "lineup",
+  "media_id": "17998396797074470",
+  "permalink": "https://www.instagram.com/reel/DgZzaY6BHZQ/",
+  "quando": "2026-12-01T10:50:10+00:00"
  }
 ]
