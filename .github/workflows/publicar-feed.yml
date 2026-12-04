@@ -13,6 +13,10 @@ on:
         description: "Só gerar as imagens, sem publicar (true/false)"
         required: false
         default: "false"
+      oferta:
+        description: "sim = publica a próxima arte de oferta (cupom) em vez do próximo item do feed"
+        required: false
+        default: ""
       origem:
         description: "Quem disparou (agenda = horário automático externo; vazio = botão manual)"
         required: false
@@ -75,6 +79,8 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.post_id }}" ]; then
             python scripts/render_feed.py --id "${{ github.event.inputs.post_id }}"
+          elif [ "${{ github.event.inputs.oferta }}" = "sim" ]; then
+            python scripts/render_feed.py --oferta
           else
             python scripts/render_feed.py
           fi

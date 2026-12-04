@@ -1,10 +1,10 @@
 """Escolhe o próximo item de content/feed.json (carrossel ou imagem) e gera os JPEGs 1080x1350.
 Saída: out/feed/<id>/01.jpg, 02.jpg... e out/feed_next.json (id, tipo, arquivos, legenda).
-Uso: python scripts/render_feed.py [--id fc001_pessego] [--todos]   (--todos renderiza o banco inteiro, para revisão)
+Uso: python scripts/render_feed.py [--id fc001_pessego] [--todos] [--oferta] [--ofertas-todas]   (--todos renderiza o banco inteiro, para revisão)
 """
 import html, json, os, sys, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from cta import aplicar_cta  # cupom de content/cta.json
+from cta import aplicar_cta, tirar_revenda  # cupom de content/cta.json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "template", "assets")
@@ -56,7 +56,7 @@ def bottle(s, left, top, h):
 
 def slide_html(sl, idx, total, single):
     s = sl["sabor"]; c = CORES[s]; t = sl["t"]
-    dark = t in ("lista", "cta")
+    dark = t in ("lista", "cta", "oferta")
     MAXB[0] = 1195 if single else 10**6
     body = []
     if t == "capa":
@@ -110,6 +110,18 @@ def slide_html(sl, idx, total, single):
         else:
             body.append(f'<div style="position:absolute;left:80px;right:420px;top:720px;font-weight:700;font-size:52px;line-height:1.15;color:{c["bg2"]}">{esc(sl["texto"])}</div>')
             body.append(bottle(s, 760, 560, 660))
+    elif t == "oferta":
+        a = sl["arte"]; amarelo = "#ffc21a"; verde = "#2e9e3e"
+        body.append(f'<div class="c" style="top:120px;font-size:250px;letter-spacing:-8px;color:{amarelo}">{esc(a["selo"])}</div>')
+        body.append(f'<div class="c" style="top:385px;font-weight:700;font-size:{fit(a["sub"],60,960,.55)}px">{esc(a["sub"])}</div>')
+        body.append(f'<div class="c" style="top:475px;font-size:66px;letter-spacing:-1px">De {esc(a["preco_de"])} por <span style="color:{amarelo}">{esc(a["preco_por"])}</span></div>')
+        body.append(f'<div class="c" style="top:552px;font-weight:700;font-size:40px;opacity:.85">a garrafa</div>')
+        body.append(f'<div class="c" style="top:625px"><span style="display:inline-block;padding:24px 52px;border-radius:28px;background:{verde};color:#fff;font-size:{fit("CUPOM: " + a["cupom"],66,900,.68)}px">CUPOM: {esc(a["cupom"])}</span></div>')
+        body.append(f'<div class="c" style="top:752px;font-weight:700;font-size:32px;opacity:.8">{esc(a["nota"])}</div>')
+        body.append(bottle(s, 150, 820, 520))
+        body.append(f'<div style="position:absolute;left:430px;right:70px;top:880px;box-sizing:border-box;padding:28px 30px;border-radius:28px;background:{verde};color:#fff;font-size:{fit(a["chamada"],50,1300,.62)}px;line-height:1.1;text-align:center">{esc(a["chamada"])}</div>')
+        for k, bl in enumerate(a["bullets"]):
+            body.append(f'<div style="position:absolute;left:450px;right:60px;top:{1060 + k * 62}px;font-weight:700;font-size:40px">• {esc(bl)}</div>')
     else:
         raise ValueError("tipo de slide desconhecido: " + t)
     if t == "cta" or single:
@@ -143,18 +155,39 @@ def render_item(item, page, outdir):
 def load(p, default):
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else default
 
+def ofertas_itens():
+    """Monta os posts de oferta (content/ofertas.json) no formato do banco do feed."""
+    cfg = load(os.path.join(ROOT, "content", "ofertas.json"), {"itens": []})
+    itens = []
+    for o in cfg.get("itens", []):
+        nome = CORES[o["sabor"]]["nome"].capitalize().replace("Limão", "Limão")
+        leg = cfg["legenda"].replace("{nome}", nome).replace("{emoji}", o.get("emoji", ""))
+        itens.append({"id": o["id"], "tipo": "imagem", "oferta": True, "legenda": leg,
+                      "slides": [{"t": "oferta", "sabor": o["sabor"], "arte": cfg["arte"]}]})
+    return itens
+
+def proxima_oferta(posted):
+    """A que nunca saiu (na ordem do arquivo) ou a que saiu há mais tempo: revezamento por sabor."""
+    ofs = ofertas_itens()
+    ultimo = {x["id"]: i for i, x in enumerate(posted)}
+    return sorted(ofs, key=lambda o: ultimo.get(o["id"], -1))[0]
+
 def main():
     from playwright.sync_api import sync_playwright
-    feed = load(os.path.join(ROOT, "content", "feed.json"), [])
+    feed = load(os.path.join(ROOT, "content", "feed.json"), []) + ofertas_itens()
     posted = load(os.path.join(ROOT, "state", "posted_feed.json"), [])
     done = {x["id"] for x in posted}
-    if "--todos" in sys.argv:
+    if "--ofertas-todas" in sys.argv:
+        itens = ofertas_itens()
+    elif "--oferta" in sys.argv:
+        itens = [proxima_oferta(posted)]
+    elif "--todos" in sys.argv:
         itens = feed
     elif "--id" in sys.argv:
         want = sys.argv[sys.argv.index("--id") + 1]
         itens = [next(x for x in feed if x["id"] == want)]
     else:
-        pend = [x for x in feed if x["id"] not in done]
+        pend = [x for x in feed if x["id"] not in done and not x.get("oferta")]
         if not pend:
             first = posted[0]["id"]
             pend = [next(x for x in feed if x["id"] == first)]
@@ -169,7 +202,8 @@ def main():
         b.close()
     if len(itens) == 1:
         it = itens[0]
-        json.dump({"id": it["id"], "tipo": it["tipo"], "legenda": aplicar_cta(it["legenda"]),
+        leg = tirar_revenda(it["legenda"]) if it.get("oferta") else aplicar_cta(it["legenda"])
+        json.dump({"id": it["id"], "tipo": it["tipo"], "legenda": leg,
                    "arquivos": [f"{i:02d}.jpg" for i in range(1, len(it["slides"]) + 1)]},
                   open(os.path.join(ROOT, "out", "feed_next.json"), "w", encoding="utf-8"), ensure_ascii=False)
 

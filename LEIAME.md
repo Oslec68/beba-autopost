@@ -61,7 +61,7 @@ Vá em **Settings → Secrets and variables → Actions → New repository secre
 - "Você encontra no OXXO" aparece só em **Morango e Tangerina**.
 - Nunca aparece "Distribuidor Oficial". O rodapé é sempre "CP Comercial | WhatsApp (11) 94764-6006".
 - **Legenda sem "Quer revender?"** (27/11/2026): revenda é do perfil de empresas, não da @beba.wellness. O revisor barra legenda com essa linha.
-- **Cupom** (27/11/2026): toda legenda publicada ganha, antes das hashtags, "🎟️ Cupom CPCOMERCIAL50: 50% de desconto na primeira compra por assinatura." e "👉 Segue a @beba.wellness". O texto fica em `content/cta.json` (para desligar, `"ativo": false`) e é aplicado por `scripts/cta.py` na hora de publicar.
+- **Cupom** (27/11/2026, posição mudada em 04/12/2026): toda legenda publicada abre com "🎟️ Cupom CPCOMERCIAL50: 50% de desconto na primeira compra por assinatura." (aparece sem clicar em "mais") e ganha "👉 Segue a @beba.wellness" antes das hashtags. O texto fica em `content/cta.json` (para desligar, `"ativo": false`) e é aplicado por `scripts/cta.py` na hora de publicar.
 
 ## Formatos dos Reels e capa (01/11/2026)
 - Os Reels se alternam entre **5 formatos**: `vs` (Refri comum × Pura Fibra), `quiz` (pergunta com 3 opções), `lineup` (os 4 sabores), `checklist` e `rotina` (o modelo original). O sistema sempre usa o formato que está há mais tempo sem sair, então nunca saem dois vídeos seguidos com a mesma cara. Para fixar um formato num post, coloque `"formato": "quiz"` (por exemplo) nele em `content/posts.json`.
@@ -121,3 +121,8 @@ Cada Reel do Instagram pode sair também como **Reel na Página do Facebook** li
 - **Opcional:** `FB_PAGE_ID` (variável) com o ID da Página. Sem ele, o sistema descobre a Página pelo próprio token.
 - Se o Facebook falhar, o Reel do Instagram já saiu e nada mais é afetado. O aviso no WhatsApp/Telegram mostra "Facebook: <link>" ou "Facebook: falhou".
 - Script: `scripts/publish_fb_reel.py` (início → upload pelo link do GitHub Pages → publicação → espera ficar pronto).
+
+## Artes de oferta do cupom (04/12/2026)
+- Modelo do post de 13/11: arte com 50% OFF, preço, CUPOM: CPCOMERCIAL50 e a garrafa de um sabor; legenda abre com o cupom. Uma por sabor, em `content/ofertas.json` (textos da arte e da legenda ficam lá).
+- Com `"ativo": true`, o disparo das 13h publica uma arte de oferta no lugar do Reel quando a última oferta saiu há mais de `intervalo_horas` (68 h, ou seja, a cada 3 dias). Os sabores se revezam.
+- Prévia sem publicar: Actions → **Prévia das artes de oferta** → Run workflow; as imagens ficam no artefato da execução.

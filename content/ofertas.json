@@ -1,0 +1,22 @@
+{
+ "_leia": "Artes de oferta do cupom (modelo do post de 13/11). Com ativo=true, o disparo das 13h publica uma delas no lugar do Reel quando a última oferta saiu há mais de 'intervalo_horas' (68 h = a cada 3 dias). Elas se revezam por sabor.",
+ "ativo": false,
+ "intervalo_horas": 68,
+ "itens": [
+  {"id": "of001_limao", "sabor": "limao", "emoji": "🍋"},
+  {"id": "of002_tangerina", "sabor": "tangerina", "emoji": "🍊"},
+  {"id": "of003_morango", "sabor": "morango", "emoji": "🍓"},
+  {"id": "of004_pessego", "sabor": "pessego", "emoji": "🍑"}
+ ],
+ "arte": {
+  "selo": "50% OFF",
+  "sub": "na 1ª compra da assinatura",
+  "preco_de": "R$ 8,90",
+  "preco_por": "R$ 4,45",
+  "cupom": "CPCOMERCIAL50",
+  "nota": "o desconto aparece na tela de pagamento",
+  "chamada": "Comenta QUERO que te mando o link",
+  "bullets": ["Cancele quando quiser", "Frete grátis na Grande SP"]
+ },
+ "legenda": "🎟️ Cupom CPCOMERCIAL50: 50% de desconto na primeira compra por assinatura.\nPura Fibra {nome} de R$ 8,90 por R$ 4,45 a garrafa. {emoji}\n\n✓ 6 g de fibra = 24% da fibra do dia\n✓ Zero açúcar e zero caloria\n✓ Frete grátis na Grande SP\n✓ Cancele quando quiser\n\nComenta QUERO que eu te mando o link 👇\n👉 Segue a @beba.wellness\n\n#purafibra #cupom #zeroaçucar #bebidafuncional #bebawellness"
+}
