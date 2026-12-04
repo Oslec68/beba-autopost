@@ -111,17 +111,17 @@ def slide_html(sl, idx, total, single):
             body.append(f'<div style="position:absolute;left:80px;right:420px;top:720px;font-weight:700;font-size:52px;line-height:1.15;color:{c["bg2"]}">{esc(sl["texto"])}</div>')
             body.append(bottle(s, 760, 560, 660))
     elif t == "oferta":
-        a = sl["arte"]; amarelo = "#ffc21a"; verde = "#2e9e3e"
-        body.append(f'<div class="c" style="top:120px;font-size:250px;letter-spacing:-8px;color:{amarelo}">{esc(a["selo"])}</div>')
-        body.append(f'<div class="c" style="top:385px;font-weight:700;font-size:{fit(a["sub"],60,960,.55)}px">{esc(a["sub"])}</div>')
-        body.append(f'<div class="c" style="top:475px;font-size:66px;letter-spacing:-1px">De {esc(a["preco_de"])} por <span style="color:{amarelo}">{esc(a["preco_por"])}</span></div>')
-        body.append(f'<div class="c" style="top:552px;font-weight:700;font-size:40px;opacity:.85">a garrafa</div>')
-        body.append(f'<div class="c" style="top:625px"><span style="display:inline-block;padding:24px 52px;border-radius:28px;background:{verde};color:#fff;font-size:{fit("CUPOM: " + a["cupom"],66,900,.68)}px">CUPOM: {esc(a["cupom"])}</span></div>')
-        body.append(f'<div class="c" style="top:752px;font-weight:700;font-size:32px;opacity:.8">{esc(a["nota"])}</div>')
-        body.append(bottle(s, 150, 820, 520))
-        body.append(f'<div style="position:absolute;left:430px;right:70px;top:880px;box-sizing:border-box;padding:28px 30px;border-radius:28px;background:{verde};color:#fff;font-size:{fit(a["chamada"],50,1300,.62)}px;line-height:1.1;text-align:center">{esc(a["chamada"])}</div>')
+        a = sl["arte"]; amarelo = "#ffc21a"; verde = "#2e9e3e"; nw = "white-space:nowrap;"
+        body.append(f'<div class="c" style="{nw}top:115px;font-size:{fit(a["selo"],200,1000,.74)}px;letter-spacing:-6px;color:{amarelo}">{esc(a["selo"])}</div>')
+        body.append(f'<div class="c" style="{nw}top:335px;font-weight:700;font-size:{fit(a["sub"],58,960,.56)}px">{esc(a["sub"])}</div>')
+        body.append(f'<div class="c" style="{nw}top:418px;font-size:62px;letter-spacing:-1px">De {esc(a["preco_de"])} por <span style="color:{amarelo}">{esc(a["preco_por"])}</span></div>')
+        body.append(f'<div class="c" style="{nw}top:492px;font-weight:700;font-size:38px;opacity:.85">a garrafa</div>')
+        body.append(f'<div class="c" style="{nw}top:560px"><span style="display:inline-block;padding:22px 48px;border-radius:28px;background:{verde};color:#fff;font-size:{fit("CUPOM: " + a["cupom"],62,880,.70)}px">CUPOM: {esc(a["cupom"])}</span></div>')
+        body.append(f'<div class="c" style="{nw}top:682px;font-weight:700;font-size:30px;opacity:.8">{esc(a["nota"])}</div>')
+        body.append(bottle(s, 130, 740, 455))
+        body.append(f'<div style="position:absolute;left:420px;right:70px;top:780px;box-sizing:border-box;padding:26px 28px;border-radius:28px;background:{verde};color:#fff;font-size:44px;line-height:1.12;text-align:center">{esc(a["chamada"])}</div>')
         for k, bl in enumerate(a["bullets"]):
-            body.append(f'<div style="position:absolute;left:450px;right:60px;top:{1060 + k * 62}px;font-weight:700;font-size:40px">• {esc(bl)}</div>')
+            body.append(f'<div style="position:absolute;left:430px;right:40px;top:{1000 + k * 60}px;font-weight:700;font-size:38px;{nw}">• {esc(bl)}</div>')
     else:
         raise ValueError("tipo de slide desconhecido: " + t)
     if t == "cta" or single:
