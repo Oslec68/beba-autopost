@@ -1,7 +1,10 @@
 name: Prévia das artes de oferta
 
-# Só gera as imagens das artes de oferta (content/ofertas.json) e guarda como artefato da execução. Não publica nada.
+# Só gera as imagens das artes de oferta (content/ofertas.json) e guarda no branch "previa-ofertas". Não publica nada.
 on: workflow_dispatch
+
+permissions:
+  contents: write
 
 jobs:
   previa:
@@ -18,7 +21,13 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Gerar as artes
         run: python scripts/render_feed.py --ofertas-todas
-      - uses: actions/upload-artifact@v4
-        with:
-          name: previa-ofertas
-          path: out/feed/
+      - name: Guardar no branch previa-ofertas
+        run: |
+          mkdir -p /tmp/previa && cp -r out/feed/* /tmp/previa/
+          git config user.name "beba-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan previa-ofertas
+          git rm -rfq . && rm -rf out build site
+          cp -r /tmp/previa/* .
+          git add -A && git commit -qm "Prévia das artes de oferta"
+          git push -fq origin previa-ofertas
