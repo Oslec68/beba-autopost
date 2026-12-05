@@ -42,6 +42,14 @@ def revisar_post(p):
         erros.append(f"OXXO citado para {p.get('sabor')} (só Morango e Tangerina)")
     if bool(p.get("oxxo")) != ("oxxo" in p.get("legenda", "").lower()):
         erros.append("campo oxxo e legenda não batem")
+    try:  # regra do Celso (05/12/2026): post do OXXO não leva cupom
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from cta import aplicar_cta
+        final = aplicar_cta(p.get("legenda", ""), oxxo=p.get("oxxo"))
+        if "oxxo" in final.lower() and "CPCOMERCIAL50" in final:
+            erros.append("legenda final com OXXO e cupom juntos (post do OXXO não leva cupom)")
+    except ImportError:
+        pass
     if "quer revender" in p.get("legenda", "").lower():
         erros.append("legenda com 'Quer revender?' (revenda é do perfil de empresas, não da @beba.wellness)")
     for k, lim in LIMITES.items():

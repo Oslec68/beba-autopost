@@ -147,7 +147,7 @@ def main():
     open(os.path.join(proj, "index.html"), "w", encoding="utf-8").write(html)
     out = os.path.join(ROOT, "out"); os.makedirs(out, exist_ok=True)
     mp4 = os.path.join(out, post["id"] + ".mp4")
-    legenda = aplicar_cta(post["legenda"])  # cupom de content/cta.json
+    legenda = aplicar_cta(post["legenda"], oxxo=post.get("oxxo"))  # cupom de content/cta.json (nunca em post do OXXO)
     open(os.path.join(out, post["id"] + ".txt"), "w", encoding="utf-8").write(legenda)
     json.dump({"id": post["id"], "mp4": mp4, "legenda": legenda, "formato": formato, "capa_ms": F["capa"],
                "bloqueados": sorted(bloqueados)},

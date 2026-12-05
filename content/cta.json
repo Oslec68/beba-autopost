@@ -1,10 +1,11 @@
 {
- "_leia": "Chamada do cupom que entra em todas as legendas publicadas pelo autopost (Reels e feed), com a 1ª linha (cupom) abrindo a legenda e o 'Segue' antes das hashtags. Para desligar, troque \"ativo\" para false. A linha 'Quer revender?' não sai nesta conta (é do perfil de empresas): cta.py tira essa linha de qualquer legenda.",
+ "_leia": "Chamada das legendas do autopost (Reels e feed). Regra do Celso (05/12/2026): post que fala do OXXO NÃO leva cupom; com cupom_so_em_ofertas=true o cupom só sai nas artes de oferta (content/ofertas.json), e Reels/carrosséis levam só o 'Segue' antes das hashtags. Se cupom_so_em_ofertas=false, o cupom volta para os posts que não citam o OXXO (1ª linha no topo). A linha 'Quer revender?' não sai nesta conta: cta.py tira essa linha de qualquer legenda.",
  "ativo": true,
  "cupom": "CPCOMERCIAL50",
  "linhas": [
   "🎟️ Cupom CPCOMERCIAL50: 50% de desconto na primeira compra por assinatura.",
   "👉 Segue a @beba.wellness"
  ],
- "posicao": "topo"
+ "posicao": "topo",
+ "cupom_so_em_ofertas": true
 }

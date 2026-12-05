@@ -202,7 +202,10 @@ def main():
         b.close()
     if len(itens) == 1:
         it = itens[0]
-        leg = tirar_revenda(it["legenda"]) if it.get("oferta") else aplicar_cta(it["legenda"])
+        oxxo_slides = "oxxo" in json.dumps(it.get("slides", []), ensure_ascii=False).lower()
+        leg = tirar_revenda(it["legenda"]) if it.get("oferta") else aplicar_cta(it["legenda"], oxxo=oxxo_slides)
+        if it.get("oferta") and "oxxo" in leg.lower():
+            sys.exit("Arte de oferta com OXXO na legenda: cupom e OXXO não andam juntos (regra do Celso, 05/12/2026)")
         json.dump({"id": it["id"], "tipo": it["tipo"], "legenda": leg,
                    "arquivos": [f"{i:02d}.jpg" for i in range(1, len(it["slides"]) + 1)]},
                   open(os.path.join(ROOT, "out", "feed_next.json"), "w", encoding="utf-8"), ensure_ascii=False)
