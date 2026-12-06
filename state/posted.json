@@ -1,12 +1,5 @@
 [
  {
-  "id": "pf023_morango",
-  "formato": "rotina",
-  "media_id": "18120923282324233",
-  "permalink": "https://www.instagram.com/reel/DfQfUzdkpDX/",
-  "quando": "2026-11-02T23:30:04+00:00"
- },
- {
   "id": "pf027_morango",
   "formato": "vs",
   "media_id": "18114680429334812",
@@ -587,5 +580,12 @@
   "media_id": "18043540082894348",
   "permalink": "https://www.instagram.com/reel/DgnQOX5gl1S/",
   "quando": "2026-12-06T16:12:05+00:00"
+ },
+ {
+  "id": "pf023_morango",
+  "formato": "vs",
+  "media_id": "18131046713313758",
+  "permalink": "https://www.instagram.com/reel/Dgn5dRiSSpM/",
+  "quando": "2026-12-06T22:12:23+00:00"
  }
 ]
