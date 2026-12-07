@@ -23,6 +23,12 @@ def tirar_revenda(legenda):
     linhas = [l for l in legenda.split("\n") if not l.strip().startswith("Quer revender")]
     return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip()
 
+def legenda_reels(cfg=None):
+    """Legenda fixa dos Reels (content/cta.json, "legenda_reels"), texto exato do Celso (07/12/2026). None se não houver."""
+    cfg = cfg if cfg is not None else carregar()
+    leg = (cfg.get("legenda_reels") or "").strip()
+    return leg or None
+
 def cita_oxxo(texto):
     return "oxxo" in (texto or "").lower()
 

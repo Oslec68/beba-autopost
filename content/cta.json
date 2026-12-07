@@ -7,5 +7,7 @@
   "👉 Segue a @beba.wellness"
  ],
  "posicao": "topo",
- "cupom_so_em_ofertas": true
+ "cupom_so_em_ofertas": true,
+ "legenda_reels": "Tá no OXXO! 🧡🍓🍊\nAgora ficou fácil achar Pura Fibra perto de você. É só entrar no localizador, digitar seu bairro, cidade ou CEP e ver no mapa qual OXXO tem Morango e Tangerina.\n\n24% de fibra diária, zero açúcar e muito sabor.\n👉 Link na bio: purafibra-localizador.vercel.app\nFicou com dúvida? Chama no WhatsApp (11) 94764-6006.\n\n#PuraFibra #BebaWellness #OXXO #BebidaFuncional #Fibra #ZeroAçúcar",
+ "_leia_legenda_reels": "Legenda fixa de TODO Reel (texto exato do Celso, 07/12/2026). Se existir, render_next usa ela no lugar da legenda do banco, sem cupom e sem acrescentar nada. Para voltar às legendas do banco, apague este campo."
 }
