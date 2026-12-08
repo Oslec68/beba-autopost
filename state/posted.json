@@ -1,12 +1,5 @@
 [
  {
-  "id": "pf028_pessego",
-  "formato": "quiz",
-  "media_id": "18062609015717269",
-  "permalink": "https://www.instagram.com/reel/DfV8w6MEYKi/",
-  "quando": "2026-11-05T02:23:23+00:00"
- },
- {
   "id": "pf022_tangerina",
   "formato": "lineup",
   "media_id": "17992025738866699",
@@ -586,5 +579,12 @@
   "media_id": "17897551464617141",
   "permalink": "https://www.instagram.com/reel/DgsZz0CBP0D/",
   "quando": "2026-12-08T16:12:04+00:00"
+ },
+ {
+  "id": "pf028_pessego",
+  "formato": "rotina",
+  "media_id": "17959380207032404",
+  "permalink": "https://www.instagram.com/reel/DgtDFmXB8Iz/",
+  "quando": "2026-12-08T22:12:41+00:00"
  }
 ]
