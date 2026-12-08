@@ -1,13 +1,5 @@
 [
  {
-  "id": "pf014_tangerina",
-  "formato": "rotina",
-  "media_id": "metricool-417148642",
-  "permalink": "https://www.instagram.com/reel/DfVuRg7AL7w/",
-  "quando": "2026-11-05T00:15:00+00:00",
-  "via": "metricool (API do app bloqueada)"
- },
- {
   "id": "pf028_pessego",
   "formato": "quiz",
   "media_id": "18062609015717269",
@@ -587,5 +579,12 @@
   "media_id": "18055251437885443",
   "permalink": "https://www.instagram.com/reel/DgqeZGthtrg/",
   "quando": "2026-12-07T22:13:38+00:00"
+ },
+ {
+  "id": "pf014_tangerina",
+  "formato": "checklist",
+  "media_id": "17897551464617141",
+  "permalink": "https://www.instagram.com/reel/DgsZz0CBP0D/",
+  "quando": "2026-12-08T16:12:04+00:00"
  }
 ]
