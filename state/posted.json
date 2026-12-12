@@ -1,12 +1,5 @@
 [
  {
-  "id": "pf016_pessego",
-  "formato": "checklist",
-  "media_id": "17877470448585213",
-  "permalink": "https://www.instagram.com/reel/Dfcv0vAE_tZ/",
-  "quando": "2026-11-07T17:45:09+00:00"
- },
- {
   "id": "pf033_limao",
   "formato": "vs",
   "media_id": "18120112208090711",
@@ -586,5 +579,12 @@
   "media_id": "18144347743527113",
   "permalink": "https://www.instagram.com/reel/Dg2tCCFhn6s/",
   "quando": "2026-12-12T16:12:25+00:00"
+ },
+ {
+  "id": "pf016_pessego",
+  "formato": "rotina",
+  "media_id": "17893739721619909",
+  "permalink": "https://www.instagram.com/reel/Dg3WLj1BOAq/",
+  "quando": "2026-12-12T22:11:59+00:00"
  }
 ]
