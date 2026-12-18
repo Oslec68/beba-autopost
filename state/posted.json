@@ -1,12 +1,5 @@
 [
  {
-  "id": "pf045_morango",
-  "formato": "vs",
-  "media_id": "18474017887143784",
-  "permalink": "https://www.instagram.com/reel/Dfj5Rm3gIz0/",
-  "quando": "2026-11-10T12:22:23+00:00"
- },
- {
   "id": "pf025_limao",
   "formato": "quiz",
   "media_id": "17917303407520865",
@@ -586,5 +579,12 @@
   "media_id": "18137117344683764",
   "permalink": "https://www.instagram.com/reel/DhEOKsKBLXh/",
   "quando": "2026-12-17T22:12:04+00:00"
+ },
+ {
+  "id": "pf045_morango",
+  "formato": "quiz",
+  "media_id": "18121426217091851",
+  "permalink": "https://www.instagram.com/reel/DhGKAu8RZDl/",
+  "quando": "2026-12-18T16:14:18+00:00"
  }
 ]
