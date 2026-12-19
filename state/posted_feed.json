@@ -126,13 +126,6 @@
   "quando": "2026-12-01T08:58:17+00:00"
  },
  {
-  "id": "of002_tangerina",
-  "tipo": "imagem",
-  "media_id": "17941768260127518",
-  "permalink": "https://www.instagram.com/p/Dgp1kgAl_Wx/",
-  "quando": "2026-12-07T16:16:27+00:00"
- },
- {
   "id": "of003_morango",
   "tipo": "imagem",
   "media_id": "18086269256354315",
@@ -152,5 +145,12 @@
   "media_id": "17949411660086707",
   "permalink": "https://www.instagram.com/p/DhBAWG4DsXX/",
   "quando": "2026-12-16T16:13:14+00:00"
+ },
+ {
+  "id": "of002_tangerina",
+  "tipo": "imagem",
+  "media_id": "17979569384942805",
+  "permalink": "https://www.instagram.com/p/DhIujVrntVe/",
+  "quando": "2026-12-19T16:11:33+00:00"
  }
 ]
