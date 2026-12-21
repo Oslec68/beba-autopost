@@ -1,5 +1,5 @@
 📊 @beba.wellness — desempenho dos Reels (84 medidos)
 Top 3: pf073_morango (65) | pf076_tangerina (48) | pf064_tangerina (41)
-Melhor formato: vs (19.9) · pior: lineup (13.7)
+Melhor formato: vs (20.8) · pior: lineup (13.4)
 Melhor sabor: morango · pior: limao
-Pesos usados daqui pra frente: checklist 1.06, lineup 0.77, quiz 1.11, rotina 0.79, vs 1.11
+Pesos usados daqui pra frente: checklist 1.05, lineup 0.74, quiz 1.07, rotina 0.84, vs 1.15
