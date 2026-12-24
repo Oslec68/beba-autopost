@@ -1,12 +1,5 @@
 [
  {
-  "id": "pf059_limao",
-  "formato": "quiz",
-  "media_id": "18249961273315645",
-  "permalink": "https://www.instagram.com/reel/DfspnEFoX37/",
-  "quando": "2026-11-13T21:58:45+00:00"
- },
- {
   "id": "pf060_tangerina",
   "formato": "rotina",
   "media_id": "17954308941313336",
@@ -586,5 +579,12 @@
   "media_id": "18453617014179420",
   "permalink": "https://www.instagram.com/reel/DhVmn5cBJjC/",
   "quando": "2026-12-24T16:12:54+00:00"
+ },
+ {
+  "id": "pf059_limao",
+  "formato": "vs",
+  "media_id": "18208417963375946",
+  "permalink": "https://www.instagram.com/reel/DhWPyitBXU1/",
+  "quando": "2026-12-24T22:12:32+00:00"
  }
 ]
