@@ -1,12 +1,5 @@
 [
  {
-  "id": "pf060_tangerina",
-  "formato": "rotina",
-  "media_id": "17954308941313336",
-  "permalink": "https://www.instagram.com/reel/DftHz7TjybO/",
-  "quando": "2026-11-14T02:22:26+00:00"
- },
- {
   "id": "pf050_pessego",
   "formato": "checklist",
   "media_id": "18213728992362827",
@@ -586,5 +579,12 @@
   "media_id": "18208417963375946",
   "permalink": "https://www.instagram.com/reel/DhWPyitBXU1/",
   "quando": "2026-12-24T22:12:32+00:00"
+ },
+ {
+  "id": "pf060_tangerina",
+  "formato": "lineup",
+  "media_id": "18123758212770763",
+  "permalink": "https://www.instagram.com/reel/DhY0lSzKbMO/",
+  "quando": "2026-12-25T22:12:33+00:00"
  }
 ]
